@@ -1,0 +1,6 @@
+{
+  "envAllow": ["PATH", "LANG", "TERM", "NODE_ENV"],
+  "commandAllow": ["node", "npm", "git"],
+  "network": { "mode": "allowlist", "hosts": ["registry.npmjs.org"] },
+  "timeoutMs": 60000
+}
