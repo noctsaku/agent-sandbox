@@ -1,0 +1,14 @@
+{
+  "name": "agent-sandbox",
+  "version": "1.0.0",
+  "description": "Zero-install seatbelt for coding agents: scrubbed env (no real secrets), fake HOME, command/network policy checked before execution, before/after workspace diff, hash-chained audit log. 100% local, zero dependencies.",
+  "type": "module",
+  "bin": { "agent-sandbox": "agent-sandbox.mjs" },
+  "scripts": {
+    "test": "node --test test/agent-sandbox.test.mjs",
+    "build-demo": "node scripts/build-demo.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["ai-agent", "sandbox", "security", "audit-log", "coding-agent", "policy", "secrets", "node"],
+  "license": "MIT"
+}
